@@ -1,0 +1,9 @@
+[package]
+name = "redteam-rfc004"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+pq-bench = { path = "../pq-bench" }
