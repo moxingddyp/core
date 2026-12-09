@@ -3,6 +3,7 @@ resolver = "2"
 members = [
     "crates/core-types",
     "crates/pq-bench",
+    "crates/redteam-rfc001",
 ]
 
 [workspace.package]
