@@ -1,0 +1,10 @@
+[package]
+name = "slh-dsa-fips205"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Clean-room, zero-dependency NIST FIPS 205 SLH-DSA-SHA2-128s implementation, canonical anti-replay L1 spend templates, and commodity CPU benchmark harness (RFC-003)"
+
+[dependencies]
+core-types = { path = "../core-types" }

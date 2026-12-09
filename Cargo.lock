@@ -9,3 +9,10 @@ version = "0.1.0"
 [[package]]
 name = "pq-bench"
 version = "0.1.0"
+
+[[package]]
+name = "slh-dsa-fips205"
+version = "0.1.0"
+dependencies = [
+ "core-types",
+]
