@@ -1,0 +1,9 @@
+[package]
+name = "genesis-fair-launch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Clean-room, zero-dependency RFC-004 Sybil-proof genesis Merkle auditor, Union-Find cap engine, and 120s PoW emission analyzer"
+
+[dependencies]
